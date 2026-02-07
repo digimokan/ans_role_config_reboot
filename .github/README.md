@@ -54,7 +54,7 @@ Reboot the system, and wait for it to reach a ready state.
        # NOTE: may be adivisable to run all handlers prior to rebooting
        - name: "Run all handlers"
          ansible.builtin.meta: flush_handlers
-       - name: "Reboot the system, and wait for it to reach a ready state"
+       - name: "Reboot the system, as required"
          ansible.builtin.include_role:
            name: ans_role_config_reboot
          vars:
