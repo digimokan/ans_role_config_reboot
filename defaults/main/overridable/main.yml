@@ -1,0 +1,3 @@
+# max number of seconds to wait for system to be ready, after reboot
+cfg_reboot_wait_for_ready_timeout_sec: 600
+

@@ -1,0 +1,3 @@
+# if any var in this array of bools is true, reboot is triggered
+cfg_reboot_requests: []
+

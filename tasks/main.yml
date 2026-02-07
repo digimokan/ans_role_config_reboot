@@ -1,0 +1,7 @@
+- name: "Reboot the system, and wait for it to reach a ready state"
+  ansible.builtin.reboot:
+    reboot_timeout: "{{ cfg_reboot_wait_for_ready_timeout_sec }}"
+  become: true
+  become_user: root
+  when: cfg_reboot_requests is any
+
